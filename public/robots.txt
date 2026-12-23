@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Allow: /jobs
+Allow: /companies
+Allow: /services
+Allow: /about
+Disallow: /dashboard
+Disallow: /profile
+Disallow: /post-job
+Disallow: /login
+Disallow: /register
+
+Sitemap: https://jobnest-app-mini-project.netlify.app/sitemap.xml
